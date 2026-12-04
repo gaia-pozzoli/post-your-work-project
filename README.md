@@ -18,6 +18,18 @@ The program allows users to explore bike-sharing statistics.
 
     python bikeshare.py
 
+## Dataset
+
+The project uses bike-sharing data from three US cities:
+- Chicago
+- New York City
+- Washington
+
+The datasets contain information about bike trips, including
+travel times, stations, and user characteristics.
+
+CSV files are excluded from version control using .gitignore.
+
 ## Information about how to use your project
 
 This could include:
