@@ -46,7 +46,18 @@ def load_data(city, month, day):
 
 
 def time_stats(df):
-    """Displays statistics on the most frequent times of travel."""
+    """
+    Calculates and displays statistics about the most frequent
+    travel times in the selected bikeshare dataset.
+
+    The statistics include:
+    - Most common month
+    - Most common day of the week
+    - Most common start hour
+
+    Args:
+        df (pandas.DataFrame): Filtered bikeshare data.
+    """
 
     print('\nCalculating The Most Frequent Times of Travel...\n')
     start_time = time.time()
