@@ -76,7 +76,17 @@ def time_stats(df):
 
 
 def station_stats(df):
-    """Displays statistics on the most popular stations and trip."""
+    """
+    Displays statistics about the most frequently used bike stations.
+
+    The statistics include:
+    - Most common start station
+    - Most common end station
+    - Most frequent combination of start and end stations
+
+    Args:
+        df (pandas.DataFrame): Filtered bikeshare trip data.
+    """
 
     print('\nCalculating The Most Popular Stations and Trip...\n')
     start_time = time.time()
