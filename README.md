@@ -16,7 +16,7 @@ The program allows users to explore bike-sharing statistics.
 2. Place the dataset in the project directory.
 3. Run the application using:
 
-    python bikeshare.py
+    python bikeshare_starter.py
 
 ## Dataset
 
