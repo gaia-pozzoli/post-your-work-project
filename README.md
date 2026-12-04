@@ -4,12 +4,19 @@
 
 Describe what your project is about and what it does
 
-
 ## Project Overview
 
 This project analyzes bike-sharing data from New York City using Python.
 
 The program allows users to explore bike-sharing statistics.
+
+## How to Run
+
+1. Install Python and pandas.
+2. Place the dataset in the project directory.
+3. Run the application using:
+
+    python bikeshare.py
 
 ## Information about how to use your project
 
