@@ -93,14 +93,22 @@ def time_stats(df):
     print('\nCalculating The Most Frequent Times of Travel...\n')
     start_time = time.time()
 
-    # display the most common month
+    # Check if the dataframe is empty
+    if df.empty:
+        print('No trips found for the selected filters.')
+        return
 
+    # Display the most common month
+    most_common_month = df['month'].mode()[0]
+    print('Most Common Month:', most_common_month)
 
-    # display the most common day of week
+    # Display the most common day of week
+    most_common_day = df['day_of_week'].mode()[0]
+    print('Most Common Day of Week:', most_common_day)
 
-
-    # display the most common start hour
-
+    # Display the most common start hour
+    most_common_hour = df['hour'].mode()[0]
+    print('Most Common Start Hour:', most_common_hour)
 
     print("\nThis took %s seconds." % (time.time() - start_time))
     print('-' * 40)
