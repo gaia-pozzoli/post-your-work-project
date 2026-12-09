@@ -129,17 +129,23 @@ def user_stats(df):
     start_time = time.time()
 
     # Display counts of user types
-
+    print('\nUser Types:')
+    print(df['User Type'].value_counts())
 
     # Display counts of gender
-
+    if 'Gender' in df.columns:
+        print('\nGender Counts:')
+        print(df['Gender'].value_counts())
 
     # Display earliest, most recent, and most common year of birth
-
+    if 'Birth Year' in df.columns:
+        print('\nBirth Year Statistics:')
+        print('Earliest Birth Year:', df['Birth Year'].min())
+        print('Most Recent Birth Year:', df['Birth Year'].max())
+        print('Most Common Birth Year:', df['Birth Year'].mode()[0])
 
     print("\nThis took %s seconds." % (time.time() - start_time))
     print('-' * 40)
-
 
 def main():
     while True:
