@@ -17,17 +17,54 @@ def get_filters():
         (str) month - name of the month to filter by, or "all" to apply no month filter
         (str) day - name of the day of week to filter by, or "all" to apply no day filter
     """
+
     print('Hello! Let\'s explore some US bikeshare data!')
-    # get user input for city (chicago, new york city, washington). HINT: Use a while loop to handle invalid inputs
 
+    # Get user input for city
+    cities = ['chicago', 'new york city', 'washington']
 
-    # get user input for month (all, january, february, ... , june)
+    while True:
+        city = input(
+            '\nWould you like to see data for Chicago, New York City, or Washington?\n'
+        ).strip().lower()
 
+        if city in cities:
+            break
 
-    # get user input for day of week (all, monday, tuesday, ... sunday)
+        print('Invalid city. Please try again.')
 
+    # Get user input for month
+    months = [
+        'all', 'january', 'february', 'march', 'april', 'may', 'june'
+    ]
+
+    while True:
+        month = input(
+            '\nWhich month? January, February, March, April, May, June, or all?\n'
+        ).strip().lower()
+
+        if month in months:
+            break
+
+        print('Invalid month. Please try again.')
+
+    # Get user input for day of week
+    days = [
+        'all', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday'
+    ]
+
+    while True:
+        day = input(
+            '\nWhich day? Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, or all?\n'
+        ).strip().lower()
+
+        if day in days:
+            break
+
+        print('Invalid day. Please try again.')
 
     print('-' * 40)
+
     return city, month, day
 
 
@@ -62,8 +99,7 @@ def load_data(city, month, day):
     # Filter by month if applicable
     if month != 'all':
         months = [
-            'january', 'february', 'march',
-            'april', 'may', 'june'
+            'january', 'february', 'march', ' april', 'may', 'june'
         ]
 
         month = months.index(month) + 1
