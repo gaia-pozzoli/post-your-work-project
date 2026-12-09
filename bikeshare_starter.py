@@ -99,7 +99,7 @@ def load_data(city, month, day):
     # Filter by month if applicable
     if month != 'all':
         months = [
-            'january', 'february', 'march', ' april', 'may', 'june'
+            'january', 'february', 'march', 'april', 'may', 'june'
         ]
 
         month = months.index(month) + 1
@@ -166,6 +166,11 @@ def station_stats(df):
     print('\nCalculating The Most Popular Stations and Trip...\n')
     start_time = time.time()
 
+    # Check if the dataframe is empty
+    if df.empty:
+        print('No trips found for the selected filters.')
+        return
+
     # Display most commonly used start station
     most_common_start = df['Start Station'].mode()[0]
     print('Most Common Start Station:', most_common_start)
@@ -190,6 +195,11 @@ def trip_duration_stats(df):
     print('\nCalculating Trip Duration...\n')
     start_time = time.time()
 
+    # Check if the dataframe is empty
+    if df.empty:
+        print('No trips found for the selected filters.')
+        return
+
     # Display total travel time
     total_travel_time = df['Trip Duration'].sum()
     print('Total Travel Time:', total_travel_time, 'seconds')
@@ -207,6 +217,11 @@ def user_stats(df):
 
     print('\nCalculating User Stats...\n')
     start_time = time.time()
+
+    # Check if the dataframe is empty
+    if df.empty:
+        print('No trips found for the selected filters.')
+        return
 
     # Display counts of user types
     print('\nUser Types:')
